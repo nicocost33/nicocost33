@@ -12,11 +12,10 @@ After decades in corporate leadership, coaching, and spiritual inquiry, I began 
 
 ### Explore the Complete Archive
 
-👉 **[Open the Interactive Writing Archive (379 Works)](https://github.io)**  
+👉 **[Open the Interactive Writing Archive (379 Works)](https://nicocost33.github.io/writing-archive)**  
 Browse, search, and filter my entire collection across categories, subcategories, platforms, and publication dates — or hit **Surprise Me** to land on a random piece.
 
-* **GitHub Repository:** [`nicocost33/writing-archive`](https://github.com)
-* **Medium:** [https://medium.com](https://medium.com) *(Editor of Evolution of Consciousness & Systemic Critique)*
+* **Medium:** [About Me on Medium](https://medium.com/@nicocost33/about)
 * **Sovereignista:** [About Me on Sovereignista](https://sovereignista.com/2024/07/26/about-me-nico-cost/)
 
 ---
@@ -28,7 +27,7 @@ My essays and stories are mirrors rather than ready-made moral lessons. Especial
 1. **[To Understand Me You Need to Read More of Me](https://medium.com/infinite-impulse/to-understand-me-you-need-to-read-more-of-me-ffa2b87e61a5)** — *How the different genres and voices across my work connect into a larger whole.*
 2. **[The Undercurrent of My Work](https://medium.com/evolution-of-consciousness/undercurrent-of-my-work-self-realization-narratives-fb877d0414f9)** — *A look at the recurring themes of self-realization and inner transformation beneath the surface.*
 3. **[How to Get More Out of My Work](https://medium.com/evolution-of-consciousness/how-to-get-more-out-of-my-work-3746e2190a05)** — *Practical ways to engage with the texts as mirrors for your own inquiry.*
-4. **[The Hidden Code Inside My Stories](https://medium.com)** — *Includes my **Master Prompt Story Analysis**, designed to help you uncover the symbolic, onomastic, and philosophical layers hidden inside my fiction.*
+4. **[The Hidden Code Inside My Stories](https://medium.com/evolution-of-consciousness/deep-reading-literary-detective-ai-prompt-ca2facb3742a)** — *Includes my **Master Prompt Story Analysis**, designed to help you uncover the symbolic, onomastic, and philosophical layers hidden inside my fiction.*
 
 ---
 
